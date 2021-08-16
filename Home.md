@@ -21,7 +21,7 @@ What remains of the Season 1 world can be downloaded here: [Slabserver Season I]
 During late November 2015, WelshLP created a Slabserver Discord for the community to interact in the lead up to the start of Season 2, where the community began to consolidate its primary discussion over the subreddit. During this time, Eyadish joined the admin team, as part of preparations for the new season.
 
 # 2016
-On February 9th, WelshLP also created a Etho Discord server in response to a [reddit thread(https://www.reddit.com/r/ethoslab/comments/44xuxv/is_there_a_discord_channel_for_etho_fans_yet/) created by user benji7425. This led to an increase in Slabserver community members due to the proximity of the two Discord servers, and the Slabserver Discord was shortly merged into the Etho Discord. 
+On February 9th, WelshLP also created a Etho Discord server in response to a [reddit thread](https://www.reddit.com/r/ethoslab/comments/44xuxv/is_there_a_discord_channel_for_etho_fans_yet/) created by user benji7425. This led to an increase in Slabserver community members due to the proximity of the two Discord servers, and the Slabserver Discord was shortly merged into the Etho Discord. 
 
 ##Season 2
 
